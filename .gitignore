@@ -41,3 +41,4 @@
 *.dwo
 /PowderGL/x64/Debug
 /.vs
+/build/Debug/x64
